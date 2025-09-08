@@ -282,7 +282,7 @@ window.addEventListener("resize", () => {
 });
 
 const fadeOutEls = document.querySelectorAll(
-  "#second h2, #second p, #third h2, #third p, #forth h2"
+  "#second h2, #second p, #third h2, #third p, #forth h2, #third .saru-img,#contact .contact-item"
 );
 
 const observer = new IntersectionObserver(
@@ -307,9 +307,10 @@ fadeOutEls.forEach((el) => {
 });
 
 gsap.to(".wheel", {
-  rotate: 1800,
+  rotate: 900,
+  x: "300%",
   scrollTrigger: {
-    trigger: "body",
+    trigger: "#third",
     scrub: true,
   },
 });
